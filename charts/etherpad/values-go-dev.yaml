@@ -1,3 +1,3 @@
 image:
-  tag: "sha256:4bf6a1200933e9980fe0f0df92792049994c36f68c0995a36f39382f5252f63c"
+  tag: "sha256:dd76bf35c4eff4e203072e2dcc4083f4e4c07e876aae38c19ffceb346c015fab"
   repository: ghcr.io/ether/etherpad-go
